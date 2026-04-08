@@ -30,7 +30,7 @@ MIDDLEWARE = [
 ]
 
 ROOT_URLCONF = "ebay_search.urls"
-USE_MOCK_DATA = True
+
 WSGI_APPLICATION = "ebay_search.wsgi.application"
 
 DATABASES = {
