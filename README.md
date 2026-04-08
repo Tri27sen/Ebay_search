@@ -140,6 +140,7 @@ cd backend
 source venv/bin/activate
 pytest
 ```
+Add USE_MOCK_DATA = True if Sandbox Api Key is not working 
 
 The test suite covers:
 - Token cache validity (hit / miss / expiry)
