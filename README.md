@@ -14,7 +14,7 @@ A full-stack web application that lets users search eBay listings in real time u
 - 🔐 OAuth 2.0 Client Credentials flow, credentials never reach the browser  
 - ⚡ **Token caching** — single token reused until near-expiry  
 - 💀 Skeleton loading cards, graceful empty and error states  
-- 📱 Fully responsive — works on mobile, tablet, desktop  
+-  
 
 ---
 
